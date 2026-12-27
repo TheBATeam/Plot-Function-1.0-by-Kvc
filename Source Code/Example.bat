@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title Plot 1.0 - Demo - www.thebateam.org
+Title Plot 1.0 - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 
@@ -36,4 +36,4 @@ Batbox /c 0x0f /g 3 2 /d " Now, you can graphically find the intersection of two
 Pause >nul
 
 REM Visit, https://batchprogrammers.blogspot.com
-REM #TheBATeam
+REM #TheBATeam (Now Batch-Man)

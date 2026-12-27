@@ -6,12 +6,12 @@ REM This Plot function simply plots a Character (maybe '*') on the cmd console..
 REM As specified to the function through passed arguments or a'Plot file'.
 
 REM This Function is Created by Kvc At,3:05 PM 12/31/2015 ... So, It is a new year gift from
-REM #TheBATeam to all the other batch programmers...
+REM #TheBATeam (Now Batch-Man) to all the other batch programmers...
 
 REM It maybe useful in mathematical calculations,graphs etc.
 
 REM We hope, you'll like our work... Show your love and Response at our Blog:
-REM www.thebateam.org
+REM https://batch-man.com
 
 
 Set Error=1
@@ -123,5 +123,5 @@ Echo.
 Echo. Example: Call Plot * 0a 1 2,2 3,3 4,4 5,5 6,6 7,7 8,8
 Echo. Example: Call Plot * 0c 2 -F "Example.Plot"
 Echo. 
-Echo. For more: visit, www.thebateam.org #TheBATeam
+Echo. For more: visit, https://batch-man.com #TheBATeam ^(Now Batch-Man^)
 Exit /b %error%

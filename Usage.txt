@@ -23,4 +23,4 @@
  Example: Call Plot * 0a 1 2,2 3,3 4,4 5,5 6,6 7,7 8,8
  Example: Call Plot * 0c 2 -F "Example.Plot"
  
- For more: visit, www.thebateam.org #TheBATeam
+ For more: visit, https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed) #TheBATeam (Now Batch-Man)
